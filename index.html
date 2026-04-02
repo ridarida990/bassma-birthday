@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Bassma 🎉</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  color: #333;
+  overflow: hidden;
+}
+
+h1 {
+  margin-top: 50px;
+  font-size: 50px;
+  color: #fff;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #fff; }
+  to { text-shadow: 0 0 30px #ffdee9; }
+}
+
+p {
+  font-size: 22px;
+  margin: 20px auto;
+  width: 80%;
+  color: #fff;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 20px;
+  border: none;
+  border-radius: 25px;
+  background: #fff;
+  color: #ff5e79;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #ffe5e9;
+}
+
+#messageBox {
+  display: none;
+  background: rgba(255,255,255,0.3);
+  border-radius: 20px;
+  padding: 25px;
+  margin-top: 20px;
+  animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.heart {
+  position: absolute;
+  font-size: 25px;
+  color: #ff4e68;
+  animation: float 6s ease-in infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); }
+  100% { transform: translateY(-10vh); }
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🎂 Happy Birthday Bassma 🎉</h1>
+
+<p>
+Bassma zin dyali 🌷 <br>
+Kanbghik bzaf w nmout 3lik ❤️<br>
+Ntmanna lik 3am jdid 3mr b fara7 w sa3ada w t7e9e9i ga3 li tmnay 💫<br>
+Nty wa7da special f7yati nhbek barcha barcha 🫶🏻💖
+</p>
+
+<button onclick="showMessage()">deghti Hna hobyy 😍🎁</button>
+
+<div id="messageBox">
+  <h2>💌رسالة خاصة</h2>
+  <p>
+  Bassma 💕,<br>
+  3id Milad Sa3id ya ajmal warda w afdel bent fl3alam 🌸<br>
+  Ntmanna lik ayyam kamlin farah ya afrel katkota 🤗<br>
+  Chokran 7it nti katdiryy bzf 3la 9bely rbyy ykhalik liya 7yati ntyyy 3iniya ntyy 3omryyy w zawjatyy lhaboba 😘🫶🏻<br>
+  🎉💖🎉
+  </p>
+</div>
+
+<audio autoplay loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function showMessage() {
+  document.getElementById("messageBox").style.display = "block";
+}
+
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 6000);
+
+}, 300);
+</script>
+
+</body>
+</html>
